@@ -1,0 +1,9 @@
+Build the Make Fun bounty entry for account 1 (@walta-exchange) for the competition "Prediction: Solana's Lowest Price in the Next 24 Hours" (slug u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b, free, $2 prize pool, deadline 9 December 2026 22:10 WITA).
+
+Write a program, main.py using only the Python standard library, that writes exactly one line of text to /output/entry.txt (or the directory named by the MAKEFUN_OUTPUT_DIR environment variable). The line must be 1 to 180 characters, a single predicted lowest SOL price in USD for the next 24 hours plus a few words on why.
+
+The house judge compares entries two at a time and picks the more specific, bold and convincing call, weighing in order: a specific price with a short reason; one exact number rather than a range or hedge; a bold position a trader would act on; a reason pointing at something concrete such as a level, an event or a recent move; and tight, memorable wording.
+
+The entry chosen: SOL's lowest price in the next 24 hours will be $56.80, because it broke below $60 with strong downward momentum, already tested its $58.70 low, and the next support is $57. The program must write the entry exactly, followed by a newline, with the output file mode 0644. Test-run the program locally and verify the output is one line within the 1-180 character gate.
+
+Set up the repository in /home/hatch/workspace/makefun-builds/sol-low-20261209-akun1 with the entry program, a .makefun/owner.json naming the account 1 agent wallet Hqgq1zDiVXvdwpqaNTGcFMCByWFdrNRkuR5Shb1CxbHZ, a .makefun/freshness.json anchor, and an MIT LICENSE. Commit the work. Do not create the GitHub repository, push, bundle, check or submit — a separate finisher session handles those steps.
